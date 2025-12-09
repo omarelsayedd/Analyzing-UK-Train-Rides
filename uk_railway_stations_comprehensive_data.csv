@@ -1,0 +1,32 @@
+﻿name,CRS_Code,City_Town,Local_Authority,Region,Country,Postcode,X,Y,NR_Region,NR_Route,Station_Type,Is_Terminal,Is_Junction,Primary_Function,DfT_Category,Has_LU_or_Metro,Has_Bus_Station,Has_ParkAndRide,Step_Free_Access,Direct_Connections_Count,Lines_Count,Bus_Stops_Count,Car_Park_Capacity,Bike_Parking_Capacity
+Edinburgh Waverley,EDB,Edinburgh,City of Edinburgh,Scotland,Scotland,EH1 1BB,-3.1904199,55.9519018,Scotland's Railway,Scotland,Terminus,Yes,Yes,Long-distance hub,A,No,Yes,No,Yes,15,12,25,0,200
+Cardiff Central,CDF,Cardiff,Cardiff,Wales,Wales,CF10 1EP,-3.1797057,51.4755495,Wales & Western,Wales,Through,No,Yes,Long-distance hub,A,No,Yes,Yes,Yes,12,8,18,248,120
+Swindon,SWI,Swindon,Swindon,South West,England,SN1 1BG,-1.7858762,51.5656526,Wales & Western,Great Western Main Line,Through,No,Yes,Regional hub,B,No,Yes,Yes,Yes,8,3,12,400,80
+Warrington Bank Quay,WBQ,Warrington,Warrington,North West,England,WA1 1SB,-2.6031782,53.3859367,North West & Central,West Coast Main Line,Through,No,No,Regional hub,C1,No,Yes,Yes,Yes,6,2,8,300,40
+Nottingham,NOT,Nottingham,Nottingham,East Midlands,England,NG2 3AW,-1.1449555,52.9473037,Eastern,East Midlands,Through,No,Yes,Regional hub,B,Yes (Tram),Yes,Yes,Yes,10,7,20,0,150
+Peterborough,PBO,Peterborough,Peterborough,East of England,England,PE1 1ND,-0.2503162,52.5746038,Eastern,East Coast Main Line,Through,No,Yes,Regional hub,B,No,Yes,Yes,Yes,8,5,15,550,100
+London Waterloo,WAT,London,Lambeth,London,England,SE1 8SW,-0.112801,51.5028379,Southern,Wessex,Terminus,Yes,No,Long-distance hub,A,Yes (Underground),Yes,No,Yes,18,10,30,0,180
+London St Pancras International,STP,London,Camden,London,England,N1C 4QP,-0.1270027,51.5327196,Eastern,East Midlands,Terminus,Yes,Yes,Long-distance hub,A,Yes (Underground),Yes,No,Yes,16,8,25,0,250
+London Euston,EUS,London,Camden,London,England,NW1 2RT,-0.1341909,51.5288526,North West & Central,West Coast Main Line South,Terminus,Yes,No,Long-distance hub,A,Yes (Underground),Yes,No,Yes,15,7,28,0,200
+Leicester,LEI,Leicester,Leicester,East Midlands,England,LE2 7AB,-1.1236065,52.6321088,Eastern,East Midlands,Through,No,Yes,Regional hub,B,No,Yes,Yes,Yes,9,6,16,500,110
+Manchester Piccadilly,MAN,Manchester,Manchester,North West,England,M1 2QB,-2.2301402,53.4772197,North West & Central,North West,Terminus,Yes,Yes,Long-distance hub,A,Yes (Metrolink),Yes,Yes,Yes,14,9,22,0,180
+York,YRK,York,York,Yorkshire and the Humber,England,YO24 1AY,-1.0937301,53.9577037,Eastern,East Coast Main Line,Through,No,Yes,Regional hub,B,No,Yes,Yes,Yes,12,7,14,250,120
+Sheffield,SHF,Sheffield,Sheffield,Yorkshire and the Humber,England,S1 2BP,-1.4621381,53.3783713,Eastern,North and East,Through,No,Yes,Regional hub,B,Yes (Supertram),Yes,Yes,Yes,11,8,18,670,140
+Crewe,CRE,Crewe,Cheshire East,North West,England,CW1 2DB,-2.4326364,53.0889629,North West & Central,West Coast Main Line,Junction,No,Yes,Regional hub,B,No,Yes,Yes,Yes,14,6,10,1200,60
+Oxford,OXF,Oxford,Oxford,South East,England,OX1 1HS,-1.2699542,51.7534512,Wales & Western,Western,Through,No,Yes,Regional hub,B,No,Yes,Yes,Yes,9,5,15,422,150
+Didcot Parkway,DID,Didcot,South Oxfordshire,South East,England,OX11 7NP,-1.2425171,51.6112197,Wales & Western,Great Western Main Line,Parkway/Junction,No,Yes,Commuter/Park & Ride,C1,No,No,Yes,Yes,6,3,3,1100,70
+Reading,RDG,Reading,Reading,South East,England,RG1 1LZ,-0.9723182,51.4592197,Wales & Western,Great Western Main Line,Through,No,Yes,Long-distance hub,A,No,Yes,Yes,Yes,13,8,20,1080,200
+Wolverhampton,WVH,Wolverhampton,Wolverhampton,West Midlands,England,WV1 1LE,-2.120242,52.5879884,North West & Central,West Midlands,Through,No,Yes,Regional hub,B,Yes (Midland Metro),Yes,Yes,Yes,10,5,15,500,90
+Coventry,COV,Coventry,Coventry,West Midlands,England,CV1 2GW,-1.5135474,52.400739,North West & Central,West Coast Main Line,Through,No,Yes,Regional hub,B,No,Yes,Yes,Yes,8,4,12,600,100
+Nuneaton,NUN,Nuneaton,Nuneaton and Bedworth,West Midlands,England,CV11 4DQ,-1.4641837,52.5267605,North West & Central,West Coast Main Line,Junction,No,Yes,Commuter,C2,No,Yes,Yes,Partial,5,3,8,220,30
+Birmingham New Street,BHM,Birmingham,Birmingham,West Midlands,England,B2 4QA,-1.898694,52.4776459,North West & Central,West Midlands,Through,No,Yes,Long-distance hub,A,No,Yes,Yes,Yes,20,12,35,0,250
+Liverpool Lime Street,LIV,Liverpool,Liverpool,North West,England,L1 1JD,-2.9775854,53.4076085,North West & Central,North West,Terminus,Yes,No,Long-distance hub,A,No,Yes,Yes,Yes,12,7,24,0,160
+London Paddington,PAD,London,Westminster,London,England,W2 1HB,-0.177317,51.5170952,Wales & Western,Western,Terminus,Yes,Yes,Long-distance hub,A,Yes (Underground),Yes,No,Yes,16,9,32,0,220
+Stafford,STA,Stafford,Stafford,West Midlands,England,ST16 2BS,-2.1226262,52.8035815,North West & Central,West Coast Main Line,Through,No,Yes,Regional hub,C1,No,Yes,Yes,Yes,8,4,10,550,60
+Tamworth,TAM,Tamworth,Tamworth,West Midlands,England,B79 7AW,-1.6865886,52.6374678,North West & Central,West Coast Main Line,Through,No,Yes,Commuter,C2,No,Yes,Yes,Yes,4,2,6,485,40
+Doncaster,DON,Doncaster,Doncaster,Yorkshire and the Humber,England,DN1 1PE,-1.1399149,53.5219538,Eastern,East Coast Main Line,Through,No,Yes,Regional hub,B,No,Yes,Yes,Yes,11,6,16,560,90
+Leeds,LDS,Leeds,Leeds,Yorkshire and the Humber,England,LS1 4DY,-1.548621,53.794414,Eastern,East Coast Main Line,Through,No,Yes,Long-distance hub,A,No,Yes,Yes,Yes,14,10,25,1500,300
+Wakefield Westgate,WKF,Wakefield,Wakefield,Yorkshire and the Humber,England,WF1 2QN,-1.5055805,53.6822118,Eastern,East Coast Main Line,Through,No,Yes,Regional hub,C1,No,Yes,Yes,Yes,7,3,8,320,50
+London Kings Cross,KGX,London,Camden,London,England,N1 9AL,-0.1230224,51.5323954,Eastern,East Coast Main Line,Terminus,Yes,Yes,Long-distance hub,A,Yes (Underground),Yes,No,Yes,17,8,30,0,300
+Bristol Temple Meads,BRI,Bristol,Bristol,South West,England,BS1 6QF,-2.5804029,51.4490991,Wales & Western,Great Western Main Line,Through,No,Yes,Long-distance hub,A,No,Yes,Yes,Yes,14,9,22,775,180
+Durham,DHM,Durham,Durham,North East,England,DH1 1BA,-1.5815122,54.7797488,Eastern,East Coast Main Line,Through,No,No,Regional hub,C1,No,Yes,Yes,Yes,5,2,10,350,70
